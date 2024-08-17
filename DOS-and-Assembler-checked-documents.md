@@ -6,6 +6,8 @@ In recent years, there has been a significant increase in the number of inaccura
 
 [IBM PC assembly language and programming](https://archive.org/details/ibm_pc_assembly_language_and_programming-0131920634/page/n1/mode/2up)
 
+[Borland Turbo Assembler Version 4.0 Users Guide](https://archive.org/details/bitsavers_borlandturemblerVersion4.0UsersGuideNov93_13508562/page/n1/mode/2up)
+
 [Programmer's Guide To The EGA, VGA, And Super VGA Cards (3rd Edition)](https://archive.org/details/programmersguidetotheegavgaandsupervgacardsbyrichardf.ferraro19943rdedition/page/n5/mode/2up)
 
 [eXtended Memory Specification (XMS), ver 3.0](http://www.phatcode.net/res/219/files/xms30.txt)
