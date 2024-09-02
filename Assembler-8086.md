@@ -1,6 +1,6 @@
 ### 1. **Arithmetic Instructions**
-   1. 🧮 [***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
-   2. 🔢 [***AAM***](AAM-Instruction) (ASCII Adjust AX After Multiply)
+   1. [**🧮 ADD**](🧮-AAD-Instruction) (ASCII Adjust AX Before Division)
+   2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)
    3. **ADC** (Add with Carry)
    4. **ADD** (Add)
    5. **CMP** (Compare)
@@ -28,7 +28,7 @@
   23.  **LEA** (Load Effective Address)
   24.  **LDS** (Load DS with Far Pointer)
   25.  **LES** (Load ES with Far Pointer)
-  27.  📦 [**MOV**](MOV-instruction) (Move Data)
+  27.  [**📦 MOV**](📦-MOV-instruction) (Move Data)
   28.  **OUT** (Output to Port)
   29.  **POP** (Pop from Stack)
   30.  **PUSH** (Push to Stack)
@@ -36,12 +36,12 @@
   32.  **XCHG** (Exchange Data)
 
 ### 4. **Control Transfer Instructions**
-  33.  ☎️ [**CALL**](CALL-Instruction) (Call Procedure)
+  33.  [**☎️ CALL**](☎️-CALL-Instruction) (Call Procedure)
   34.  **CBW** (Convert Byte to Word)
   35.  **CWD** (Convert Word to Doubleword)
   36.  **JCXZ** (Jump if CX Zero)
   37.  **JMP** (Jump)
-  37.1 🏃 [**Jxx**](Jxx-Instructions) (Conditional Jumps)
+  37.1. [**🏃 Jxx**](🏃-Jxx-Instructions) (Conditional Jumps)
   38.  **LOOP** (Loop According to CX)
   39.  **NOP** (No Operation)
   40.  **RET** (Return from Procedure)
