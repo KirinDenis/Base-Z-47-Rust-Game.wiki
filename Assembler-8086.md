@@ -1,5 +1,5 @@
 ### 1. **Arithmetic Instructions**
-   - [***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
+   - 🧮[***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
    - [***AAM***](AAM-Instruction) (ASCII Adjust AX After Multiply)
    - **ADC** (Add with Carry)
    - **ADD** (Add)
@@ -29,7 +29,7 @@
    - **LDS** (Load DS with Far Pointer)
    - **LES** (Load ES with Far Pointer)
    - **LODS** (Load String into AL/AX)
-   - [**MOV**](MOV-instruction) (Move Data)
+   - 📦 [**MOV**](MOV-instruction) (Move Data)
    - **MOVS** (Move String)
    - **OUT** (Output to Port)
    - **POP** (Pop from Stack)
@@ -38,7 +38,7 @@
    - **XCHG** (Exchange Data)
 
 ### 4. **Control Transfer Instructions**
-   - [**CALL**](CALL-Instruction) (Call Procedure)
+   - ☎️ [**CALL**](CALL-Instruction) (Call Procedure)
    - **CBW** (Convert Byte to Word)
    - **CLC** (Clear Carry Flag)
    - **CLD** (Clear Direction Flag)
