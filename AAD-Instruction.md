@@ -1,4 +1,4 @@
-### 🔢 **AAD Instruction (ASCII Adjust AX Before Division)**
+### 🧮 **AAD Instruction (ASCII Adjust AX Before Division)**
 
 **📝 Description:**  
 The `AAD` (ASCII Adjust AX Before Division) instruction is used in the Intel 8086 microprocessor to adjust the value in the `AX` register before performing a division operation on unpacked BCD (Binary-Coded Decimal) numbers. Specifically, it converts a two-digit BCD number stored in the `AH` and `AL` registers into a binary number in the `AX` register. This is crucial when you want to perform arithmetic operations like division on BCD values.
