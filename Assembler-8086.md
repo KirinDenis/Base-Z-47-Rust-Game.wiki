@@ -70,7 +70,7 @@
    57. **BTS** (Bit Test and Set)
 
 ### 8. **Flag Control Instructions**
-   58. **CLC** (Clear Carry Flag)
+   58. [**🧹 CLC**](🧹-CLC-Instruction) (Clear Carry Flag)
    59. **CLD** (Clear Direction Flag)
    60. **CLI** (Clear Interrupt Flag)
    61. **CMC** (Complement Carry Flag)
