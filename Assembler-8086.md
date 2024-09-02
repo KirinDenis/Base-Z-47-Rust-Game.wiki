@@ -74,7 +74,7 @@
    59. **CLD** (Clear Direction Flag)
    60. **CLI** (Clear Interrupt Flag)
    61. **CMC** (Complement Carry Flag)
-   62. **STC** (Set Carry Flag)
+   62. [**🚩 STC**](🚩-STC-Instruction) (Set Carry Flag)
    63. **STD** (Set Direction Flag)
    64. **STI** (Set Interrupt Flag)
 
