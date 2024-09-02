@@ -1,6 +1,6 @@
 # 🕹️ Mystery of Base Z-47 - DOS Game
 
-Welcome to the official Wiki for **Mystery of Base Z-47**—a retro-style DOS game developed entirely in Assembly language. This game is designed to take you back to the classic era of PC gaming, delivering a nostalgic experience with modern enhancements.
+Welcome to the official Wiki for **Mystery of Base Z-47**—a retro-style DOS game developed entirely in [**Assembler 8086**](Assembler-8086) language. This game is designed to take you back to the classic era of PC gaming, delivering a nostalgic experience with modern enhancements.
 
 ## 📜 About the Game
 
@@ -16,7 +16,7 @@ The game is being developed using pure Assembly language for DOS, ensuring a tru
 
 ### 🚀 Tools & Technologies
 
-- **Assembler:** The core of the game is written in Assembly, leveraging low-level programming for optimal performance on DOS systems.
+- **Assembler:** The core of the game is written in [**Assembler 8086**](Assembler-8086), leveraging low-level programming for optimal performance on DOS systems.
 - **Borland Turbo Assembler:** Used for assembling the game's source code, providing a fast and reliable development environment.
 - **Borland Turbo Debugger:** Essential for debugging the game, allowing us to efficiently track down and fix issues within the Assembly code.
 - **Volkov Commander:** A powerful file manager used during development for managing the DOS environment, including source files, executables, and other assets.
