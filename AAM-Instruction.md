@@ -1,0 +1,47 @@
+### 🔢 **AAM Instruction (ASCII Adjust AX After Multiply)**
+
+**📝 Description:**
+The `AAM` (ASCII Adjust AX After Multiply) instruction is used in the Intel 8086 microprocessor to adjust the result of a multiplication operation on unpacked BCD (Binary-Coded Decimal) numbers. This instruction is specifically designed to convert the result in the `AX` register into two separate unpacked BCD digits after a multiplication.
+
+**🔧 **Syntax:  
+```
+AAM
+```
+
+**🛠️ **Operation:**  
+When `AAM` is executed, it performs the following operation:
+```
+AH ← AL / 10
+AL ← AL % 10
+```
+This means the contents of the `AL` register (lower byte of `AX`) are divided by 10. The quotient is stored in `AH`, and the remainder is stored back in `AL`.
+
+**💡 Example Usage:**
+
+Let's say you've multiplied two unpacked BCD numbers and the result is in the `AX` register. For example, if `AL` = `3Ch` (60 in decimal) before the `AAM` instruction, executing `AAM` will convert `60` to two separate BCD digits.
+
+```assembly
+MOV AL, 0Ah  ; AL = 0Ah (10 in decimal)
+MOV AH, 05h  ; AH = 05h (5 in decimal)
+MUL AH       ; AX = AL * AH = 50h (80 in decimal)
+AAM          ; Adjust AX for BCD
+```
+
+After this operation:
+- `AH` = `08h` (8 in decimal)
+- `AL` = `00h` (0 in decimal)
+- `AX` = `0800h` (BCD representation of 80)
+
+**📜 Historical Context:**
+
+The `AAM` instruction is closely related to `AAD`, both of which were developed to facilitate operations on unpacked BCD numbers. BCD was commonly used in financial and commercial applications, where precise decimal arithmetic was necessary. The introduction of `AAM` simplified the process of converting binary results back into a format suitable for further BCD processing.
+
+**🔎 Interesting Nuances:**
+
+- **Fixed Divisor:** The `AAM` instruction always divides the value in `AL` by 10, meaning it specifically adjusts the result of operations on decimal numbers. Unlike general division instructions, you can't specify a different divisor.
+
+- **Legacy Importance:** Though not frequently used today, `AAM` was vital in early computing environments where BCD arithmetic was a standard requirement, particularly in business and accounting software.
+
+- **Specific to AX:** Like `AAD`, the `AAM` instruction operates only on the `AX` register, highlighting its design for a very specific use case.
+
+💻 **Final Note:** The `AAM` instruction is a fascinating glimpse into how early processors like the 8086 handled decimal arithmetic in an era before floating-point units became standard. While it’s less relevant in modern programming, it remains an important part of the x86 legacy, ensuring compatibility with older software and demonstrating the complexity of early computational challenges.
