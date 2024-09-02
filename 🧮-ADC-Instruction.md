@@ -11,7 +11,7 @@ ADC destination, source
 - **source**: The operand that is added to the destination. This could be a register, memory location, or immediate value.
 
 **🛠️ Operation:**
-- `ADC` performs the addition of the `destination` and `source` operands, and adds the carry flag from the FLAGS register to the result.
+- `ADC` performs the addition of the `destination` and `source` operands, and adds the carry flag from the FLAGS register to the result. [**🧹 CLC**](🧹-CLC-Instruction)(Clear Carry Flag)
 - If the carry flag was set (i.e., there was a carry from a previous addition), it is included in this addition. If it was not set, the addition is performed without an extra carry.
 
 **💡 Example Usage:**
