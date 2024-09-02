@@ -1,6 +1,6 @@
 ### 1. **Arithmetic Instructions**
    - [***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
-   - **AAM** (ASCII Adjust AX After Multiply)
+   - [***AAM***](AAM-Instruction) (ASCII Adjust AX After Multiply)
    - **ADC** (Add with Carry)
    - **ADD** (Add)
    - **CMP** (Compare)
