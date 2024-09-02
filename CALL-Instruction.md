@@ -1,4 +1,4 @@
-### 🏷 **CALL Instruction (Call Procedure)**
+### ☎️ **CALL Instruction (Call Procedure)**
 
 **📝 Description:**
 The `CALL` instruction is used to invoke a procedure (or subroutine) in the Intel 8086 microprocessor. It transfers control to the specified procedure and saves the return address—the address of the instruction following the `CALL`—on the stack. This allows the program to execute the procedure's code and then return to where it left off.
