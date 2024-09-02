@@ -41,7 +41,7 @@ In this example:
 
 - **Flag Manipulation:** Alongside `STC`, there are other instructions for flag manipulation, such as `CLC` (Clear Carry Flag) and `CMC` (Complement Carry Flag). These instructions help provide complete control over the Carry flag and its impact on arithmetic operations.
 
-**📋 **Example Use Case:**
+**📋 Example Use Case:**
 
 - **Arithmetic Preparation:** Before performing an addition that needs to account for an existing carry, using `STC` ensures that the Carry flag is set, so it is included in the addition.
 
