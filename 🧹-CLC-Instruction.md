@@ -41,7 +41,7 @@ In this example:
 
 - **Flag Manipulation:** While `CLC` is used to clear the Carry flag, the `STC` (Set Carry Flag) instruction is used to set it. The `CMC` (Complement Carry Flag) instruction can toggle the Carry flag, flipping it between `0` and `1`.
 
-**📋 **Example Use Case:**
+**📋 Example Use Case:**
 
 - **Arithmetic Preparation:** Before performing addition or subtraction that requires precise control over the carry bit, using `CLC` ensures that any previous carry is cleared, providing a clean slate for accurate arithmetic results.
 
