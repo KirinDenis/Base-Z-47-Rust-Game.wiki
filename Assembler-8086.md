@@ -12,7 +12,7 @@
   11. **MUL** (Unsigned Multiply)
   12. **NEG** (Negate)
   13. **SBB** (Subtract with Borrow)
-  14. - **SUB** (Subtract)
+  14.  **SUB** (Subtract)
 
 ### 2. **Logical Instructions**
   15.  **AND** (Logical AND)
@@ -29,61 +29,61 @@
   24.  **LDS** (Load DS with Far Pointer)
   25.  **LES** (Load ES with Far Pointer)
   27.  📦 [**MOV**](MOV-instruction) (Move Data)
-  29.  **OUT** (Output to Port)
-  30.  **POP** (Pop from Stack)
-  31.  **PUSH** (Push to Stack)
-  32.  **STOS** (Store String)
-  33.  **XCHG** (Exchange Data)
+  28.  **OUT** (Output to Port)
+  29.  **POP** (Pop from Stack)
+  30.  **PUSH** (Push to Stack)
+  31.  **STOS** (Store String)
+  32.  **XCHG** (Exchange Data)
 
 ### 4. **Control Transfer Instructions**
-  34.  ☎️ [**CALL**](CALL-Instruction) (Call Procedure)
-  35.  **CBW** (Convert Byte to Word)
-  41.  **CWD** (Convert Word to Doubleword)
-  43.  **JCXZ** (Jump if CX Zero)
-  44.  **JMP** (Jump)
-  45.  **LOOP** (Loop According to CX)
-  46.  **NOP** (No Operation)
-  47.  **RET** (Return from Procedure)
-  48.  **SCAS** (Scan String)
+  33.  ☎️ [**CALL**](CALL-Instruction) (Call Procedure)
+  34.  **CBW** (Convert Byte to Word)
+  35.  **CWD** (Convert Word to Doubleword)
+  36.  **JCXZ** (Jump if CX Zero)
+  37.  **JMP** (Jump)
+  38.  **LOOP** (Loop According to CX)
+  39.  **NOP** (No Operation)
+  40.  **RET** (Return from Procedure)
+  41.  **SCAS** (Scan String)
 
 ### 5. **String Manipulation Instructions**
-  52.  **CMPS** (Compare String)
-  53.  **LODS** (Load String)
-  54.  **MOVS** (Move String)
-  55.  **SCAS** (Scan String)
-  56.  **STOS** (Store String)
+  42.  **CMPS** (Compare String)
+  43.  **LODS** (Load String)
+  44.  **MOVS** (Move String)
+  45.  **SCAS** (Scan String)
+  46.  **STOS** (Store String)
 
 ### 6. **Shift and Rotate Instructions**
-   58. **ROL** (Rotate Left)
-   59.  **ROR** (Rotate Right)
-   60. **RCL** (Rotate Through Carry Left)
-   61. **RCR** (Rotate Through Carry Right)
-   62. **SAL/SHL** (Shift Arithmetic/Logical Left)
-   63. **SAR** (Shift Arithmetic Right)
-   64. **SHR** (Shift Logical Right)
+   47. **ROL** (Rotate Left)
+   48.  **ROR** (Rotate Right)
+   49. **RCL** (Rotate Through Carry Left)
+   50. **RCR** (Rotate Through Carry Right)
+   51. **SAL/SHL** (Shift Arithmetic/Logical Left)
+   52. **SAR** (Shift Arithmetic Right)
+   53. **SHR** (Shift Logical Right)
 
 ### 7. **Bit Manipulation Instructions**
-   65. **BT** (Bit Test)
-   66. **BTC** (Bit Test and Complement)
-   67. **BTR** (Bit Test and Reset)
-   68. **BTS** (Bit Test and Set)
+   54. **BT** (Bit Test)
+   55. **BTC** (Bit Test and Complement)
+   56. **BTR** (Bit Test and Reset)
+   57. **BTS** (Bit Test and Set)
 
 ### 8. **Flag Control Instructions**
-   69. **CLC** (Clear Carry Flag)
-   70. **CLD** (Clear Direction Flag)
-    **CLI** (Clear Interrupt Flag)
-    **CMC** (Complement Carry Flag)
-    **STC** (Set Carry Flag)
-    **STD** (Set Direction Flag)
-    **STI** (Set Interrupt Flag)
+   58. **CLC** (Clear Carry Flag)
+   59. **CLD** (Clear Direction Flag)
+   60. **CLI** (Clear Interrupt Flag)
+   61. **CMC** (Complement Carry Flag)
+   62. **STC** (Set Carry Flag)
+   63. **STD** (Set Direction Flag)
+   64. **STI** (Set Interrupt Flag)
 
 ### 9. **Processor Control Instructions**
-    **HLT** (Halt)
-    **WAIT** (Wait for Test)
-    **ESC** (Escape to External Device)
-    **LOCK** (Bus Lock Prefix)
+   65. **HLT** (Halt)
+   66. **WAIT** (Wait for Test)
+   67. **ESC** (Escape to External Device)
+   68. **LOCK** (Bus Lock Prefix)
 
-The Intel 8086 microprocessor, introduced in 1978, has a set of instructions that can be categorized into several groups. In total, the 8086 instruction set comprises **69 distinct instructions**, but each instruction can have multiple variants based on addressing modes and operand sizes.
+The Intel 8086 microprocessor, introduced in 1978, has a set of instructions that can be categorized into several groups. In total, the 8086 instruction set comprises **6х distinct instructions**, but each instruction can have multiple variants based on addressing modes and operand sizes.
 
 Here’s a brief overview of the main categories and some examples:
 
