@@ -38,7 +38,7 @@
    - **XCHG** (Exchange Data)
 
 ### 4. **Control Transfer Instructions**
-   - **CALL** (Call Procedure)
+   - [**CALL***](CALL-Instruction) (Call Procedure)
    - **CBW** (Convert Byte to Word)
    - **CLC** (Clear Carry Flag)
    - **CLD** (Clear Direction Flag)
