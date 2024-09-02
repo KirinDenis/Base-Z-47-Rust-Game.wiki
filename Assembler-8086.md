@@ -29,7 +29,7 @@
    - **LDS** (Load DS with Far Pointer)
    - **LES** (Load ES with Far Pointer)
    - **LODS** (Load String into AL/AX)
-   - **MOV** (Move Data)
+   - [**MOV**](MOV-instruction) (Move Data)
    - **MOVS** (Move String)
    - **OUT** (Output to Port)
    - **POP** (Pop from Stack)
