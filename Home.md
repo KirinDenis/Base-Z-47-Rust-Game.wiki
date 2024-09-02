@@ -6,7 +6,7 @@ Welcome to the official Wiki for **Mystery of Base Z-47**—a retro-style DOS ga
 
 **Mystery of Base Z-47** is set in a secret, abandoned military base where strange occurrences have been reported. You, as the protagonist, must explore the base, solve puzzles, and uncover the dark secrets hidden within its walls. The game features:
 
-- **Classic DOS gameplay:** Authentic 16-bit graphics and sound.
+- **Classic DOS gameplay:** Authentic 8-bit VGA graphics and sound.
 - **Challenging puzzles:** Test your wits and problem-solving skills.
 - **Immersive story:** Uncover the mysteries of Base Z-47 through exploration and interaction.
 
