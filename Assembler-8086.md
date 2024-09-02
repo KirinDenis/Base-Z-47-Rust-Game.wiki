@@ -41,6 +41,7 @@
   35.  **CWD** (Convert Word to Doubleword)
   36.  **JCXZ** (Jump if CX Zero)
   37.  **JMP** (Jump)
+  37.1 🏃 [**Jxx**](Jxx-Instructions) (Conditional Jumps)
   38.  **LOOP** (Loop According to CX)
   39.  **NOP** (No Operation)
   40.  **RET** (Return from Procedure)
