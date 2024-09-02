@@ -1,5 +1,5 @@
 ### 1. **Arithmetic Instructions**
-   - 🧮[***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
+   - 🧮 [***ADD***](AAD-Instruction) (ASCII Adjust AX Before Division)
    - [***AAM***](AAM-Instruction) (ASCII Adjust AX After Multiply)
    - **ADC** (Add with Carry)
    - **ADD** (Add)
