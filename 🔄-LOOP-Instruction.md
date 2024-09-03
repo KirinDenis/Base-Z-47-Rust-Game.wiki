@@ -51,7 +51,7 @@ dynamic_loop:
     DEC CX           ; Decrement CX manually
     LOOP dynamic_loop ; Continue loop if CX != 0
 
-    ; AX will be 10 after loop completion
+    ; AX will be 10 or 5 ;) after loop completion
 ```
 
 In this example, even though `CX` is initially set to 10, it is decremented inside the loop, which changes the total number of iterations dynamically.
