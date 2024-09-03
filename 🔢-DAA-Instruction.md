@@ -3,8 +3,6 @@
 **Purpose**:  
 The `DAA` (Decimal Adjust AX After Addition) instruction adjusts the result of an addition operation to correct it for decimal arithmetic. It is used after an addition operation involving packed BCD (Binary-Coded Decimal) numbers to ensure the result is a valid BCD number.
 
-**Opcode**:  
-- `DAA`
 
 **Description**:  
 After performing an addition operation, if the result is in BCD format, the `DAA` instruction adjusts the value in the `AL` register (or `AX` register for 16-bit operations) to ensure that it conforms to valid BCD digits. This adjustment is necessary because binary addition does not necessarily yield valid BCD results.
