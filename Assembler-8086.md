@@ -3,7 +3,7 @@
    2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)
    3. [**🧮 ADC**](🧮-ADC-Instruction) (Add with Carry)
    4. [**➕ ADD**](➕-ADD-Instruction) (Add)
-   5. **CMP** (Compare)
+   5. [**⚖️ CMP**](⚖️-CMP-Instruction) (Compare)
    6. **DAA** (Decimal Adjust AL after Addition)
    7. **DAS** (Decimal Adjust AL after Subtraction)
    8. **DIV** (Unsigned Divide)
@@ -40,11 +40,11 @@
   34.  **CBW** (Convert Byte to Word)
   35.  **CWD** (Convert Word to Doubleword)
   36.  **JCXZ** (Jump if CX Zero)
-  37.  **JMP** (Jump)
+  37.  [**🔀 JMP**](🔀-JMP-Instruction) (Jump)
   37.1. [**🏃 Jxx**](🏃-Jxx-Instructions) (Conditional Jumps)
   38.  **LOOP** (Loop According to CX)
   39.  **NOP** (No Operation)
-  40.  **RET** (Return from Procedure)
+  40.  [**🔄 RET**](🔄-RET-Instruction) (Return from Procedure)
   41.  **SCAS** (Scan String)
 
 ### 5. **String Manipulation Instructions**
