@@ -1,4 +1,4 @@
-### ➗ **The `DIV` Instruction**
+### ➗ **The `DIV` Instruction (for x86 and RISC)** 
 
 **Purpose**:  
 The `DIV` (Divide) instruction is used in x86 assembly language to perform integer division. It divides the contents of the `AX`, `DX:AX`, or `EDX:EAX` registers by a specified operand and stores the quotient and remainder in the appropriate registers.
