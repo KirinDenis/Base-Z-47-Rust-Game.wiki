@@ -3,9 +3,6 @@
 **Purpose**:  
 The `DAS` (Decimal Adjust AX After Subtraction) instruction adjusts the result of a subtraction operation to correct it for decimal arithmetic. It is used after performing subtraction with packed BCD (Binary-Coded Decimal) numbers to ensure the result conforms to valid BCD digits.
 
-**Opcode**:  
-- `DAS`
-
 **Description**:  
 After a subtraction operation involving BCD numbers, the `DAS` instruction adjusts the result in the `AL` register (or `AX` register for 16-bit operations) to ensure that it represents valid BCD digits. If the result of a subtraction is negative or invalid in BCD, `DAS` corrects it by adjusting the digits and handling borrow operations.
 
