@@ -84,6 +84,8 @@
    67. **ESC** (Escape to External Device)
    68. **LOCK** (Bus Lock Prefix)
 
+### X. [🕵️‍♂️ Undocumented Instructions in 8086/8088](🕵%EF%B8%8F‍♂%EF%B8%8F-Undocumented-Instructions-in-8086-8088)
+
 The Intel 8086 microprocessor, introduced in 1978, has a set of instructions that can be categorized into several groups. In total, the 8086 instruction set comprises **6х distinct instructions**, but each instruction can have multiple variants based on addressing modes and operand sizes.
 
 Here’s a brief overview of the main categories and some examples:
