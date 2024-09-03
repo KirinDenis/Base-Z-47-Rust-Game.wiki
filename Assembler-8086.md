@@ -42,7 +42,7 @@
   36.  **JCXZ** (Jump if CX Zero)
   37.  [**🔀 JMP**](🔀-JMP-Instruction) (Jump)
   37.1. [**🏃 Jxx**](🏃-Jxx-Instructions) (Conditional Jumps)
-  38.  **LOOP** (Loop According to CX)
+  38.  [**🔄 LOOP**](🔄-LOOP-Instruction) (Loop According to CX)
   39.  **NOP** (No Operation)
   40.  [**🔄 RET**](🔄-RET-Instruction) (Return from Procedure)
   41.  **SCAS** (Scan String)
