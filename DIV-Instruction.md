@@ -196,7 +196,7 @@ In this example, `AX` is multiplied by a precomputed reciprocal value, and then 
 
 ---
 
-### 🏛️ **Risk Processors and Division Optimization**
+### 🏛️ **RISC Processors and Division Optimization**
 
 **Risk Processors**:  
 RISC (Reduced Instruction Set Computing) processors often prioritize simple instructions and may not have a dedicated division instruction due to its complexity and performance cost. Instead, division may be handled by a series of simpler operations or optimized algorithms.
