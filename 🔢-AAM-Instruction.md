@@ -17,6 +17,7 @@ AL ← AL % 10
 This means the contents of the `AL` register (lower byte of `AX`) are divided by 10. The quotient is stored in `AH`, and the remainder is stored back in `AL`.
 
 **💡 Example Usage:**
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
 
 Let's say you've multiplied two unpacked BCD numbers and the result is in the `AX` register. For example, if `AL` = `3Ch` (60 in decimal) before the `AAM` instruction, executing `AAM` will convert `60` to two separate BCD digits.
 
