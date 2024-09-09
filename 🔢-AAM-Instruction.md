@@ -23,10 +23,16 @@ This means the contents of the `AL` register (lower byte of `AX`) are divided by
 Let's say you've multiplied two unpacked BCD numbers and the result is in the `AX` register. For example, if `AL` = `3Ch` (60 in decimal) before the `AAM` instruction, executing `AAM` will convert `60` to two separate BCD digits.
 
 ```assembly
-mov al, 0Ah  ; AL = 0Ah (10 in decimal)
-mov ah, 05h  ; AH = 05h (5 in decimal)
-mul ah       ; AX = AL * AH = 32h (50 in decimal)
-aam          ; AX = 0500h -> AH 05h, AL 00h -> Adjust AX for BCD
+	mov al, 0Ah  ; AL = 0Ah (10 in decimal)
+	mov ah, 05h  ; AH = 05h (5 in decimal)
+	mul ah       ; AX = AL * AH = 32h (50 in decimal)
+	aam          ; AX = 0500h -> AH 05h, AL 00h -> Adjust AX for BCD
+
+	mov ax,0010h ; AX = 16 decimal
+        aam          ; AX = 0106h -> AH 01h, AL 06h -> Adjust AX for BCD 
+
+        mov ax,00FFh
+        aam         ; ERROR Parity Flag is UP
 ```
 
 After this operation:
