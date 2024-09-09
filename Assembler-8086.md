@@ -10,9 +10,9 @@
    9. [**🧮IDIV**](🧮-IDIV-Instruction) (Signed Divide)
   10. [**✖️ IMUL**](✖%EF%B8%8FIMUL-Instruction) (Signed Multiply)
   11. [**✖️ MUL**](✖%EF%B8%8F-MUL-Instruction) (Unsigned Multiply)
-  12. **NEG** (Negate)
-  13. **SBB** (Subtract with Borrow)
-  14.  **SUB** (Subtract)
+  12. [**➖ NEG**](➖-NEG-Instruction) (Negate)
+  13. [**➖ SBB**](➖-SBB-Instruction) (Subtract with Borrow)
+  14. [**➖ SUB**](➖-SUB-Instruction) (Subtract)
 
 ### 2. **Logical Instructions**
   15.  **AND** (Logical AND)
