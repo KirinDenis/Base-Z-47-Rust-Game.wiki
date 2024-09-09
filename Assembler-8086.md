@@ -9,7 +9,7 @@
    8. [**➗ DIV**](➗-DIV-Instruction) (Unsigned Divide)
    9. [**🧮IDIV**](🧮-IDIV-Instruction) (Signed Divide)
   10. [**✖️ IMUL**](✖%EF%B8%8FIMUL-Instruction) (Signed Multiply)
-  11. **MUL** (Unsigned Multiply)
+  11. [**✖️ MUL**](✖%EF%B8%8F-MUL-Instruction) (Unsigned Multiply)
   12. **NEG** (Negate)
   13. **SBB** (Subtract with Borrow)
   14.  **SUB** (Subtract)
