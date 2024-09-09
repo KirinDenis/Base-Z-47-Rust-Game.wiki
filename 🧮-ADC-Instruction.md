@@ -16,7 +16,7 @@ ADC destination, source
 
 **💡 Example Usage:**
 
-[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/1537508a82e9581888b4de381f8611924dfbd78e/teach/Arithmetic/Arith.asm#L56)
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/3ad2c3f7ebff32073ae919cdeea3ad4b67ff34e1/teach/Arithmetic/Arith.asm#L56)
 
 ```assembly
 	mov al, 01h    ; Load 1 into AL
