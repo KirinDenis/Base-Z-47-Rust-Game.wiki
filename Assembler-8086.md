@@ -8,7 +8,7 @@
    7. [**🔢 DAS**](🔢-DAS-Instruction) (Decimal Adjust AL after Subtraction)
    8. [**➗ DIV**](➗-DIV-Instruction) (Unsigned Divide)
    9. [**🧮IDIV**](🧮-IDIV-Instruction) (Signed Divide)
-  10. [**✖️ IMUL**](✖️-IMUL-Instruction) (Signed Multiply)
+  10. [**✖️ IMUL**](✖%EF%B8%8FIMUL-Instruction) (Signed Multiply)
   11. **MUL** (Unsigned Multiply)
   12. **NEG** (Negate)
   13. **SBB** (Subtract with Borrow)
