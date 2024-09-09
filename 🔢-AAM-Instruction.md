@@ -21,16 +21,16 @@ This means the contents of the `AL` register (lower byte of `AX`) are divided by
 Let's say you've multiplied two unpacked BCD numbers and the result is in the `AX` register. For example, if `AL` = `3Ch` (60 in decimal) before the `AAM` instruction, executing `AAM` will convert `60` to two separate BCD digits.
 
 ```assembly
-MOV AL, 0Ah  ; AL = 0Ah (10 in decimal)
-MOV AH, 05h  ; AH = 05h (5 in decimal)
-MUL AH       ; AX = AL * AH = 50h (80 in decimal)
-AAM          ; Adjust AX for BCD
+mov al, 0Ah  ; AL = 0Ah (10 in decimal)
+mov ah, 05h  ; AH = 05h (5 in decimal)
+mul ah       ; AX = AL * AH = 32h (50 in decimal)
+aam          ; AX = 0500h -> AH 05h, AL 00h -> Adjust AX for BCD
 ```
 
 After this operation:
-- `AH` = `08h` (8 in decimal)
+- `AH` = `05h` (5 in decimal)
 - `AL` = `00h` (0 in decimal)
-- `AX` = `0800h` (BCD representation of 80)
+- `AX` = `0500h` (BCD representation of 50)
 
 **📜 Historical Context:**
 
