@@ -50,7 +50,7 @@ ADC destination, source
 In this example:
 - `MOV AL, 01h` loads the value `01h` into the `AL` register.
 - `MOV BL, 01h` loads the value `01h` into the `BL` register.
-- `ADC AL, BL` adds the value in `BL` to `AL` !and includes the carry from a previous operation if there was one! 
+- `ADC AL, BL` adds the value in `BL` to `AL` with out the carry flag.
 
 If there was no previous carry, `AL` will be `02h` after the `ADC` instruction. If there was a carry, `AL` will be `03h` (since `01h + 01h + 1 = 03h`).
 
