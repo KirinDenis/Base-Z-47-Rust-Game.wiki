@@ -18,7 +18,7 @@ This means the contents of the `AL` register (lower byte of `AX`) are divided by
 
 **💡 Example Usage:**
 
-[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/1537508a82e9581888b4de381f8611924dfbd78e/teach/Arithmetic/Arith.asm#L42)
 
 Let's say you've multiplied two unpacked BCD numbers and the result is in the `AX` register. For example, if `AL` = `3Ch` (60 in decimal) before the `AAM` instruction, executing `AAM` will convert `60` to two separate BCD digits.
 
