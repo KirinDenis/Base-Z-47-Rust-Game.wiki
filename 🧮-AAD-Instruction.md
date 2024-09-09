@@ -17,6 +17,8 @@ The result is stored in the `AX` register, with `AH` set to 0 and `AL` containin
 
 **💡 Example Usage:**
 
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
+
 Let's say you have two BCD digits, `05` in `AH` and `08` in `AL` (representing the number `58` in decimal). After executing `AAD`, the `AX` register will contain the decimal equivalent `58` in binary (i.e., `3A` in hexadecimal).
 
 ```assembly
