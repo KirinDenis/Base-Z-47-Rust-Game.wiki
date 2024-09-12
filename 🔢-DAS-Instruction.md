@@ -42,15 +42,13 @@ In this example:
 
 **Example**:
 ```asm
-section .text
-    MOV AL, 03h    ; AL = 0000 0011b (BCD representation of 3)
-    SUB AL, 07h    ; Subtract 7: AL = 1111 1100b (BCD result of -4)
+	mov al, 03h    ; AL = 0000 0011b (BCD representation of 3)
+	sub al, 07h    ; Subtract 7: AL = 1111 1100b = FCh (BCD result of -4)
 
-    DAS            ; Adjust AL to valid BCD: AL = 1000 0100b (BCD representation of 4 with borrow)
-    ; Continue with the rest of the program
+	das            ; Adjust AL to valid BCD: AL = 1001 0110b (BCD representation of 4 with borrow flags, 96-100=-4?)
 ```
 
-In this case, subtracting `7` from `3` results in `-4` in binary, which is not valid in BCD. `DAS` adjusts this result to `4` with a borrow indicator.
+In this case, subtracting `7` from `3` results in `-4`, which is not valid in BCD. `DAS` adjusts this result to `96` with a borrow indicator.
 
 ---
 
@@ -62,15 +60,11 @@ In this case, subtracting `7` from `3` results in `-4` in binary, which is not v
 
 **Example**:
 ```asm
-section .data
-    ; Data section (not used in this example)
+	mov al, 50h    ; AL = 0101 0000b (BCD representation of 50)
+        sub al, 25h    ; Subtract 25: AL = 0010 0101b (BCD result of 25)
 
-section .text
-    MOV AL, 50h    ; AL = 0101 0000b (BCD representation of 50)
-    SUB AL, 25h    ; Subtract 25: AL = 0010 0101b (BCD result of 25)
+        das            ; Adjust AL to BCD: AL = 0010 0101b (BCD representation of 25)
 
-    DAS            ; Adjust AL to BCD: AL = 0010 0101b (BCD representation of 25)
-    ; Continue with the rest of the program
 ```
 
 **2. **Multi-Byte BCD Arithmetic**
@@ -79,15 +73,16 @@ section .text
 
 **Example**:
 ```asm
-section .data
-    ; Data section (not used in this example)
+	mov ax, 5678h  ; AX = 5678h (BCD representation of 5718)
+        sub ax, 1234h  ; Subtract BCD number: AX = 4444h 
 
-section .text
-    MOV AX, 1234h  ; AX = 0001 0010 0011 0100b (BCD representation of 1234)
-    SUB AX, 5678h  ; Subtract BCD number: AX = 1001 1010 0100 1010b (BCD result of -4444)
+        das            ; Adjust AX to valid BCD: AX = 4444h (BCD result of 4444)
 
-    DAS            ; Adjust AX to valid BCD: AX = 0000 0000 0000 0000b (BCD result of 0000 with borrow)
-    ; Continue with the rest of the program
+	mov ax, 1020h
+        sub ax, 1012h  ; AX = 0Eh
+  
+        das 	       ; AX = 08h (BCD 8)	
+
 ```
 
 ---
