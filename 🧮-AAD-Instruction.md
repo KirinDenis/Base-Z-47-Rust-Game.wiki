@@ -1,5 +1,7 @@
 ### 🧮 **AAD Instruction (ASCII Adjust AX Before Division)**
 
+![AAD Instruction](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Images/AAD.png)
+
 **📝 Description:**  
 The `AAD` (ASCII Adjust AX Before Division) instruction is used in the Intel 8086 microprocessor to adjust the value in the `AX` register before performing a division operation on unpacked [**BCD (Binary-Coded Decimal)**](https://en.wikipedia.org/wiki/Binary-coded_decimal) numbers. Specifically, it converts a two-digit BCD number stored in the `AH` and `AL` registers into a binary number in the `AX` register. This is crucial when you want to perform arithmetic operations like division on BCD values.
 
