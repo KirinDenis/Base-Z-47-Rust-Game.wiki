@@ -32,6 +32,10 @@ ADD destination, source
         add byteValue, al
         add wordValue, ax
         add wordValue, 1234h
+
+byteValue db 10h
+wordValue dw 1010h
+
 ```
 
 In this example:
