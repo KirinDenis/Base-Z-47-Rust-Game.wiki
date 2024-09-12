@@ -16,21 +16,16 @@ When adding two packed BCD digits, the result may not be a valid BCD digit if th
 
 **Example**:
 ```asm
-section .data
-    ; Data section (not used in this example)
+	mov al, 25h   ; AL = 0010 0101b (BCD representation of 25 decimal)
+        add al, 05h   ; Add 5 to AL: AL = 0010 1010b = 2Ah = 42 dec 
 
-section .text
-    MOV AL, 25h   ; AL = 0010 0101b (BCD representation of 25)
-    ADD AL, 05h   ; Add 5 to AL: AL = 0010 1000b (BCD representation of 28)
-
-    DAA            ; Adjust AL to valid BCD: AL = 0010 1000b (BCD representation of 28)
-    ; Continue with the rest of the program
+	daa           ; Adjust AL to valid BCD: AL = 0011 0000b (BCD representation of 30)
 ```
 
 In this example:
 - `AL` initially contains `25h`, which represents the BCD value `25`.
-- Adding `05h` results in `28` in binary.
-- The `DAA` instruction adjusts this result to ensure it's a valid BCD number, though `28` is already valid in BCD format, so no change occurs.
+- Adding `05h` results in `2Ah`.
+- The `DAA` instruction adjusts this result to ensure it's a valid BCD number, though `30` is already valid in BCD format of (BCD 25 + BCD 05).
 
 ---
 
