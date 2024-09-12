@@ -22,15 +22,15 @@ The result is stored in the `AX` register, with `AH` set to 0 and `AL` containin
 Let's say you have two BCD digits, `05` in `AH` and `08` in `AL` (representing the number `58` in decimal). After executing `AAD`, the `AX` register will contain the decimal equivalent `58` in binary (i.e., `3A` in hexadecimal).
 
 ```assembly
-MOV AH, 05h  ; AH = 05h (5 in decimal)
-MOV AL, 08h  ; AL = 08h (8 in decimal)
-AAD          ; AX = (10 × 5) + 8 = 58
+	mov ah, 05h  ; AH = 05h (5 in decimal)
+	mov al, 08h  ; AL = 08h (8 in decimal)
+	aad	     ; AX = 003Ah (10 * 5) + 8 = 58 decimal (3Ah)
+	mov bl, 02h
+        div bl       ; AX = 58 / 2 = 29 (1Dh)
 ```
 
 After this operation:
-- `AX` = `003Ah` (58 in decimal)
-- `AH` = `00h`
-- `AL` = `3Ah`
+- `AX` = `001Dh` (29 in decimal)
 
 **📜 Historical Context:**
 
