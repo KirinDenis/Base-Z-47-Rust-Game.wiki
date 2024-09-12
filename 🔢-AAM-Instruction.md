@@ -1,6 +1,6 @@
 ### 🔢 **AAM Instruction (ASCII Adjust AX After Multiply)**
 
-![AAD Instruction](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Images/AAD.png)
+![AAD Instruction](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Images/AAM.png)
 
 **📝 Description:**
 The `AAM` (ASCII Adjust AX After Multiply) instruction is used in the Intel 8086 microprocessor to adjust the result of a multiplication operation on unpacked BCD (Binary-Coded Decimal) numbers. This instruction is specifically designed to convert the result in the `AX` register into two separate unpacked BCD digits after a multiplication.
