@@ -36,8 +36,8 @@ Let's say you've multiplied two unpacked BCD numbers and the result is in the `A
 ```
 
 After this operation:
+- `AL` = `0Ah` (10 in decimal)
 - `AH` = `05h` (5 in decimal)
-- `AL` = `00h` (0 in decimal)
 - `AX` = `0500h` (BCD representation of 50)
 
 **📜 Historical Context:**
