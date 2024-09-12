@@ -19,7 +19,7 @@ When subtracting two packed BCD digits, the result may not be a valid BCD digit 
 
 ```asm
 	mov al, 25h   ; AL = 0010 0101b (BCD representation of 25)
-	sub al, 06h   ; Subtract 15h: AL = 0001 1111b = 1Fh 
+	sub al, 06h   ; Subtract 06h: AL = 0001 1111b = 1Fh 
 
 	das           ; Adjust AL to valid BCD: AL = 0001 1001b (BCD result of 19)
 ```
