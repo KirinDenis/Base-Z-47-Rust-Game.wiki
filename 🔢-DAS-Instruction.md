@@ -14,19 +14,20 @@ After a subtraction operation involving BCD numbers, the `DAS` instruction adjus
 When subtracting two packed BCD digits, the result may not be a valid BCD digit if the subtraction yields a negative value or if borrowing occurs. The `DAS` instruction adjusts the result by subtracting `6` from each digit if necessary and handling the borrow accordingly.
 
 **Example**:
-```asm
-section .text
-    MOV AL, 25h   ; AL = 0010 0101b (BCD representation of 25)
-    SUB AL, 15h   ; Subtract 15: AL = 0000 1110b (BCD result of 10)
 
-    DAS           ; Adjust AL to valid BCD: AL = 0000 0000b (BCD result of 10)
-    ; Continue with the rest of the program
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
+
+```asm
+	mov al, 25h   ; AL = 0010 0101b (BCD representation of 25)
+	sub al, 06h   ; Subtract 15h: AL = 0001 1111b = 1Fh 
+
+	das           ; Adjust AL to valid BCD: AL = 0001 1001b (BCD result of 19)
 ```
 
 In this example:
 - `AL` initially contains `25h`, which represents the BCD value `25`.
-- Subtracting `15h` gives `10` in binary.
-- The `DAS` instruction adjusts this result to ensure it's in valid BCD format, though `10` is already valid in BCD, so no change occurs.
+- Subtracting `6h` gives `1Fh`.
+- The `DAS` instruction adjusts this result to ensure it's in valid BCD format, though `19` is already valid in BCD.
 
 ---
 
