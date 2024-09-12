@@ -21,15 +21,23 @@ ADD destination, source
 **💡 Example Usage:**
 
 ```assembly
-MOV AL, 10h     ; Load 16 into AL
-MOV BL, 05h     ; Load 5 into BL
-ADD AL, BL      ; AL = AL + BL (AL now contains 15)
+	mov al, 10h     ; Load 16 dec into AL
+	mov bl, 05h     ; Load 5  dec into BL
+	add al, bl      ; AL = AL + BL (AL now contains 15 hex = 21 dec)	      
+                        ; no flags
+
+        add al, byteValue         
+        add ax, wordValue 
+        add ax, 0FFFFh    ; flags chaged, owerflow 
+        add byteValue, al
+        add wordValue, ax
+        add wordValue, 1234h
 ```
 
 In this example:
 - `MOV AL, 10h` loads the hexadecimal value `10h` (decimal 16) into the `AL` register.
 - `MOV BL, 05h` loads the hexadecimal value `05h` (decimal 5) into the `BL` register.
-- `ADD AL, BL` adds the value in `BL` (5) to the value in `AL` (16). After the `ADD` instruction, `AL` will contain the result of `16 + 5`, which is `15` (hexadecimal `0Fh`).
+- `ADD AL, BL` adds the value in `BL` (5) to the value in `AL` (16). After the `ADD` instruction, `AL` will contain the result of `16 + 5`, which is `21` (hexadecimal `15h`).
 
 **📜 Historical Context and Evolution:**
 
