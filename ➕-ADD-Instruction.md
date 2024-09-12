@@ -20,6 +20,8 @@ ADD destination, source
 
 **💡 Example Usage:**
 
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
+
 ```assembly
 	mov al, 10h     ; Load 16 dec into AL
 	mov bl, 05h     ; Load 5  dec into BL
