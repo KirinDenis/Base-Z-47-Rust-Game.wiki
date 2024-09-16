@@ -1,5 +1,7 @@
 ### 🔢 **The `DAA` Instruction**
 
+![DAA Instruction](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Images/DAA.png)
+
 **Purpose**:  
 The `DAA` (Decimal Adjust AX After Addition) instruction adjusts the result of an addition operation to correct it for decimal arithmetic. It is used after an addition operation involving packed BCD (Binary-Coded Decimal) numbers to ensure the result is a valid BCD number.
 
