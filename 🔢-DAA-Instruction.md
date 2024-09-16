@@ -11,6 +11,8 @@ After performing an addition operation, if the result is in BCD format, the `DAA
 
 ### 🧩 **Basic Usage**
 
+[**Turbo Assembler Examples**](https://github.com/KirinDenis/Mystery-of-Base-Z-47-DOS-Game/blob/main/teach/Arithmetic/Arith.asm)
+
 **How It Works**:  
 When adding two packed BCD digits, the result may not be a valid BCD digit if the sum exceeds `9` or if a carry occurs. The `DAA` instruction adjusts the result by adding `6` to each digit if it is greater than `9` and correcting the carry.
 
