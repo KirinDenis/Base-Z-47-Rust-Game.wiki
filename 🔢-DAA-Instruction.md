@@ -43,36 +43,16 @@ In this example:
 
 **Example**:
 ```asm
-section .text
-    MOV AL, 99h    ; AL = 1001 1001b (BCD representation of 99)
-    ADD AL, 01h    ; Add 1 to AL: AL = 1001 1010b (BCD representation of 100)
+        mov al, 99h    ; AL = 1001 1001b (BCD representation of 99)
+        add al, 01h    ; Add 1 to AL: AL = 1001 1010b (BCD representation of 100)
 
-    DAA            ; Adjust AL to valid BCD: AL = 0000 0000b (BCD representation of 00 with carry)
-    ; Carry flag (CF) is set to indicate the result exceeds the BCD range
+        daa            ; Adjust AL to valid BCD: AL = 0000 0000b (BCD representation of 00 with carry)
+                       ; NOTE: Carry flag (CF) is set to indicate the result exceeds the BCD range
 ```
 
 In this case, `99` in BCD plus `1` results in `100` in binary, which is not a valid BCD representation. `DAA` adjusts this to `00` with a carry-out, indicating the addition resulted in a value that needs to be carried over to the next decimal place.
 
 ---
-
-### 🧩 **Advanced Usage**
-
-**1. **Decimal Arithmetic**
-
-- **Concept**: The `DAA` instruction is especially useful in decimal arithmetic where results need to be presented in BCD format. It ensures that operations involving BCD numbers (such as monetary calculations) are handled correctly.
-
-**Example**:
-```asm
-section .data
-    ; Data section (not used in this example)
-
-section .text
-    MOV AL, 99h    ; AL = 99 (BCD representation of 99)
-    ADD AL, 01h    ; Add 1: AL = 100 in binary
-
-    DAA            ; Adjust AL to BCD: AL = 00 (BCD representation of 100) with carry
-    ; Carry flag (CF) is set, indicating overflow in BCD
-```
 
 **2. **Multi-Byte BCD Arithmetic**
 
