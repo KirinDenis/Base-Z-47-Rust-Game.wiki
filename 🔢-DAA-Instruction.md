@@ -60,15 +60,11 @@ In this case, `99` in BCD plus `1` results in `100` in binary, which is not a va
 
 **Example**:
 ```asm
-section .data
-    ; Data section (not used in this example)
+	mov ax, 1234h  ; AX = 0001 0010 0011 0100b (BCD representation of 1234)
+        add ax, 5678h  ; Add BCD number: AX = 0110 1000 1010 1100b
 
-section .text
-    MOV AX, 1234h  ; AX = 0001 0010 0011 0100b (BCD representation of 1234)
-    ADD AX, 5678h  ; Add BCD number: AX = 1000 0101 0110 1000b (BCD representation of 5792)
-
-    DAA            ; Adjust AX to valid BCD: AX = 1000 0101 0110 1000b (BCD representation of 5792)
-    ; The result is correctly adjusted to BCD format
+        daa            ; Adjust AX to valid BCD: AX = 0110 1000 0001 0010b (BCD representation of 6812)
+                       ; Carry flag (CF) is set to indicate the result exceeds the BCD range
 ```
 
 ---
