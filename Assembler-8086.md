@@ -15,11 +15,11 @@
   14. [**➖ SUB**](➖-SUB-Instruction) (Subtract)
 
 ### 2. **Logical Instructions**
-  15.  **AND** (Logical AND)
-  16.  **NOT** (Logical NOT)
-  17.  **OR** (Logical OR)
-  18.  **TEST** (Logical Compare)
-  19.  **XOR** (Logical Exclusive OR)
+  15.  [**🔗 AND**](🔗-AND-Instruction) (Logical AND)
+  16.  [**🔄 NOT**](🔄-NOT-Instruction) (Logical NOT)
+  17.  [**➕ OR**](➕-OR-Instruction) (Logical OR)
+  18.  [**✅ TEST**](✅-TEST-Instruction) (Logical Compare)
+  19.  [**❌ XOR**](❌-XOR-Instruction) (Logical Exclusive OR)
 
 ### 3. **Data Transfer Instructions**
   20.  **IN** (Input from Port)
