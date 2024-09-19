@@ -1,11 +1,11 @@
 ### 1. **Arithmetic Instructions**
-   1. [**🧮 AAD**](🧮-AAD-Instruction) (ASCII Adjust AX Before Division)
-   2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)
-   3. [**🧮 ADC**](🧮-ADC-Instruction) (Add with Carry)
-   4. [**➕ ADD**](➕-ADD-Instruction) (Add)
+   1. [**🧮 AAD**](🧮-AAD-Instruction) (ASCII Adjust AX Before Division)**[CHECKED]**
+   2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)**[CHECKED]**
+   3. [**🧮 ADC**](🧮-ADC-Instruction) (Add with Carry)**[CHECKED]**
+   4. [**➕ ADD**](➕-ADD-Instruction) (Add)**[CHECKED]**
    5. [**⚖️ CMP**](⚖️-CMP-Instruction) (Compare)
-   6. [**🔢 DAA**](🔢-DAA-Instruction) (Decimal Adjust AL after Addition)
-   7. [**🔢 DAS**](🔢-DAS-Instruction) (Decimal Adjust AL after Subtraction)
+   6. [**🔢 DAA**](🔢-DAA-Instruction) (Decimal Adjust AL after Addition)**[CHECKED]**
+   7. [**🔢 DAS**](🔢-DAS-Instruction) (Decimal Adjust AL after Subtraction)**[CHECKED]**
    8. [**➗ DIV**](➗-DIV-Instruction) (Unsigned Divide)
    9. [**🧮IDIV**](🧮-IDIV-Instruction) (Signed Divide)
   10. [**✖️ IMUL**](✖%EF%B8%8FIMUL-Instruction) (Signed Multiply)
@@ -22,12 +22,12 @@
   19.  [**❌ XOR**](❌-XOR-Instruction) (Logical Exclusive OR)
 
 ### 3. **Data Transfer Instructions**
-  20.  **IN** (Input from Port)
-  21.  **INS** (Input String from Port)
-  22.  **LAHF** (Load Status Flags into AH Register)
-  23.  **LEA** (Load Effective Address)
-  24.  **LDS** (Load DS with Far Pointer)
-  25.  **LES** (Load ES with Far Pointer)
+  20.  [**⬇️ IN**](⬇%EF%B8%8F-IN-instruction) (Input from Port)
+  21.  [**💾 INS**](💾-INS-Instruction) (Input String from Port)
+  22.  [**➡️ LAHF**](➡%EF%B8%8F-LAHF-Instruction) (Load Status Flags into AH Register)
+  23.  [**📐 LEA**](📐-LEA-Instruction) (Load Effective Address)
+  24.  [**📦 LDS**](📦-LDS-Instruction) (Load DS with Far Pointer)
+  25.  [**📦 LES**](📦-LES-Instruction) (Load ES with Far Pointer)
   27.  [**📦 MOV**](📦-MOV-instruction) (Move Data)
   28.  **OUT** (Output to Port)
   29.  **POP** (Pop from Stack)
