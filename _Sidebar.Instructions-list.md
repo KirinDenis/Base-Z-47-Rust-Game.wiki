@@ -1,11 +1,11 @@
 ### 1. **Arithmetic Instructions**
-   1. [**🧮 AAD**](🧮-AAD-Instruction) (ASCII Adjust AX Before Division)**[CHECKED]**
-   2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)**[CHECKED]**
-   3. [**🧮 ADC**](🧮-ADC-Instruction) (Add with Carry)**[CHECKED]**
-   4. [**➕ ADD**](➕-ADD-Instruction) (Add)**[CHECKED]**
+   1. [**🧮 AAD**](🧮-AAD-Instruction) (ASCII Adjust AX Before Division)
+   2. [**🔢 AAM**](🔢-AAM-Instruction) (ASCII Adjust AX After Multiply)
+   3. [**🧮 ADC**](🧮-ADC-Instruction) (Add with Carry)
+   4. [**➕ ADD**](➕-ADD-Instruction) (Add)
    5. [**⚖️ CMP**](⚖️-CMP-Instruction) (Compare)
-   6. [**🔢 DAA**](🔢-DAA-Instruction) (Decimal Adjust AL after Addition)**[CHECKED]**
-   7. [**🔢 DAS**](🔢-DAS-Instruction) (Decimal Adjust AL after Subtraction)**[CHECKED]**
+   6. [**🔢 DAA**](🔢-DAA-Instruction) (Decimal Adjust AL after Addition)
+   7. [**🔢 DAS**](🔢-DAS-Instruction) (Decimal Adjust AL after Subtraction)
    8. [**➗ DIV**](➗-DIV-Instruction) (Unsigned Divide)
    9. [**🧮IDIV**](🧮-IDIV-Instruction) (Signed Divide)
   10. [**✖️ IMUL**](✖%EF%B8%8FIMUL-Instruction) (Signed Multiply)
