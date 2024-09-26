@@ -29,9 +29,9 @@
   24.  [**📦 LDS**](📦-LDS-Instruction) (Load DS with Far Pointer)
   25.  [**📦 LES**](📦-LES-Instruction) (Load ES with Far Pointer)
   27.  [**📦 MOV**](📦-MOV-instruction) (Move Data)
-  28.  **OUT** (Output to Port)
-  29.  **POP** (Pop from Stack)
-  30.  **PUSH** (Push to Stack)
+  28.  [**➡️ OUT**](➡%EF%B8%8F-OUT-Instruction) (Output to Port)
+  29.  [**📤 POP**](📤-POP-Instruction)(Pop from Stack)
+  30.  [**📥 PUSH**](📥-PUSH-Instruction) (Push to Stack)
   31.  **STOS** (Store String)
   32.  **XCHG** (Exchange Data)
 
