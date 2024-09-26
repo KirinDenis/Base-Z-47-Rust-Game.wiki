@@ -1,4 +1,4 @@
-### The `OUT` Instruction in 8086 Assembly
+### OUT Instruction
 
 The `OUT` instruction in the **8086 microprocessor** is used to send data from a register (usually **AL** or **AX**) to an **I/O port**. This instruction is crucial for communicating with external hardware devices such as keyboards, disk drives, and graphics cards.
 
